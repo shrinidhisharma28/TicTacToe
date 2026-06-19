@@ -1,0 +1,81 @@
+.glass-card {
+    width: 500px;
+    padding: 40px;
+    border-radius: 24px;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    box-shadow:
+        0 20px 40px rgba(0,0,0,0.4),
+        0 0 30px rgba(255,255,255,0.05);
+
+    transition: 0.3s;
+}
+
+.glass-card h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 15px;
+
+    font-size: 2.4rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.glass-card h2 {
+
+    text-align: center;
+    color: #cbd5e1;
+    margin-bottom: 25px;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.primary-btn {
+
+    margin-top: 25px;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #1d4ed8
+    );
+
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0 10px 20px rgba(37,99,235,0.4);
+}
+
+@keyframes pulse {
+
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.08);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.winner {
+
+    color: #22c55e;
+    animation: pulse 1s infinite;
+}

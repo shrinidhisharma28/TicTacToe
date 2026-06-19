@@ -1,0 +1,46 @@
+.cell {
+
+    width: 120px;
+    height: 120px;
+
+    border: none;
+    border-radius: 16px;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(10px);
+
+    font-size: 3rem;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.X {
+    color: #3b82f6;
+
+    text-shadow:
+        0 0 10px rgba(59,130,246,0.8),
+        0 0 20px rgba(59,130,246,0.5);
+}
+
+.O {
+    color: #ef4444;
+
+    text-shadow:
+        0 0 10px rgba(239,68,68,0.8),
+        0 0 20px rgba(239,68,68,0.5);
+}
+
+.cell:hover {
+
+    transform: translateY(-3px);
+
+    background: rgba(255,255,255,0.15);
+
+    box-shadow:
+        0 10px 20px rgba(0,0,0,0.2);
+
+}
